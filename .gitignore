@@ -1,0 +1,12 @@
+# 凭证与登录态，永不入库
+auth.json
+*.key
+*.pem
+.env
+credentials*
+*secret*
+proxy.log
+proxy.pid
+*.log
+sessions/
+*.sqlite

@@ -1,0 +1,13 @@
+# Codex 主配置模板：放到 ~/.codex/config.toml
+# 登录态在 ~/.codex/auth.json（codex login 生成），不要入库、不要外传。
+model = "gpt-6.2-sol"
+model_reasoning_effort = "high"
+service_tier = "default"
+
+# 隔离：只允许写 codex-remote 一个目录
+sandbox_mode = "workspace-write"
+approval_policy = "on-request"
+
+[sandbox_workspace_write]
+writable_roots = ["/home/USER/workspace/codex-remote"]
+network_access = true

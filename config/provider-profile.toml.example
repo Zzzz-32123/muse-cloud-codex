@@ -1,0 +1,13 @@
+# 第三方 Responses API provider profile 模板
+# 放到 ~/.codex/<name>.config.toml，用 codex -p <name> 启用；
+# 不加 -p 就是默认 ChatGPT 登录，互不影响。
+# base_url 指向本地代理（见 proxy/），由代理注入 key；
+# env_key 只是占位，真实 key 不写进配置。
+model = "your-model-name"
+model_provider = "custom-provider"
+
+[model_providers.custom-provider]
+name = "Custom Provider"
+base_url = "http://127.0.0.1:18787/v1"
+env_key = "CUSTOM_API_KEY"
+wire_api = "responses"
